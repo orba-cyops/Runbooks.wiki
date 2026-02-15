@@ -935,13 +935,23 @@ VLAN ping DNS server
 
 # What to we get here?
 
-✔ **Router-on-Stick** - Routing between VLANs via subinterfaces
+✔ **Router-on-Stick** - Routing between VLANs via subinterfaces.
+
 ✔ **Precise IP Design** - Subnets, Gateways and WAN /30 distribution
+
 ✔ **DHCP Relay + Pools** - Helper referrals and address servers by VLAN
+
 ✔ **OSPF Multi-Area Core** - Network advertising and dynamics between routers
+
 ✔ **Static Routes Supplement** - Default routes and edge connectivity
+
 ✔ **NAT on R4 (ISP)** - WAN access via PAT Overload
+
 ✔ **STP Root Per-VLAN** - Topology stability and loop prevention
+
 ✔ **Port-Security** - Device Restriction and Sticky MAC for Edge Protection
+
 ✔ **Consistent Trunk Topology** - Trunks between switches for each VLAN group
+
 ✔ **(Server / WiFi / ISP)** Logical isolation and segmentation for dedicated networks
+
